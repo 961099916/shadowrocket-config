@@ -155,3 +155,23 @@ DOMAIN,cpu-openapi.baidu.com
 # ---- QQ 音乐 / 腾讯视频常见广告素材（域名级） ----
 DOMAIN-SUFFIX,adsmind.apdcdn.tc.qq.com
 DOMAIN-SUFFIX,adver.qq.com
+
+# ---- 七猫小说 ----
+DOMAIN,cdn-ad.wtzw.com
+DOMAIN,cdn-new-ad.wtzw.com
+DOMAIN,qm-ab.wtzw.com
+DOMAIN,a-qmad.qimao.com
+DOMAIN,a-qmad.qm989.com
+DOMAIN,t-qmad.qm989.com
+DOMAIN,a6-remad.qm989.com
+DOMAIN,a-remad.qm989.com
+DOMAIN,t-remad.qm989.com
+DOMAIN-KEYWORD,remad.qm989.com
+DOMAIN-KEYWORD,qmad.qm989.com
+DOMAIN,api-adx.52qumao.com
+DOMAIN,api-cfg.52qumao.com
+DOMAIN,ad-drs.52qumao.com
+DOMAIN,ad-drs-ipv6.52qumao.com
+DOMAIN,api.jietuhb.com
+DOMAIN,pgdt.ugdtimg.com
+DOMAIN-SUFFIX,ubixioe.com

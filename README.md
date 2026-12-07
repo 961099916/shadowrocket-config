@@ -36,7 +36,7 @@ https://raw.githubusercontent.com/961099916/shadowrocket-config/main/adblock.con
 | `rules/cn-apps-reject.list` | 国内常用 App 广告域名 |
 | `rules/cn-direct.list` | 国内常用站点直连域名 |
 | `rules/custom-reject.list` | 你自己补的拦截 |
-| `modules/` | 路径级 / 开屏（需 HTTPS 解密） |
+| `modules/` | 路径级 / 开屏（需 HTTPS 解密）；含七猫模块 |
 
 ## 维护
 

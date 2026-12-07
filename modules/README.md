@@ -27,3 +27,16 @@ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rewrite/Sh
 ```
 
 本仓暂不镜像第三方模块正文，避免过期副本；只维护你自己的 `custom-reject.list` 与 `adblock.conf`。
+
+
+## 七猫小说
+
+域名级已写入 `rules/cn-apps-reject.list`（更新 `daily.conf` / `adblock.conf` 即生效）。
+
+搜索页 / 开屏等路径级：配置 → 模块，添加：
+
+```
+https://raw.githubusercontent.com/961099916/shadowrocket-config/main/modules/qimao-adblock.sgmodule
+```
+
+并开启 HTTPS 解密、安装且信任证书。七猫会检测 VPN/MITM，无法保证 100% 干净。
