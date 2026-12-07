@@ -175,3 +175,17 @@ DOMAIN,ad-drs-ipv6.52qumao.com
 DOMAIN,api.jietuhb.com
 DOMAIN,pgdt.ugdtimg.com
 DOMAIN-SUFFIX,ubixioe.com
+
+# 七猫开屏/联盟补充（启动广告）
+DOMAIN,mkt.wtzw.com
+DOMAIN,update.wtzw.com
+DOMAIN,mobads.baidu.com
+DOMAIN,mobads-pre-config.cdn.bcebos.com
+DOMAIN,qzs.gdtimg.com
+DOMAIN-SUFFIX,pglstatp-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
+DOMAIN,ug.pangolin-dsp-toutiao.com
+DOMAIN,open.e.kuaishou.cn
+DOMAIN-SUFFIX,adukwai.com
