@@ -1,0 +1,7 @@
+# Synced at 2026-12-07T06:17:37Z
+# Sources: blackmatrix7/ios_rule_script, NobyDa/Script
+Advertising.list bytes=26853 lines=792
+Advertising_Domain.list bytes=5906886 lines=290403
+ZhihuAds.list bytes=1198 lines=23
+ChinaMax.list bytes=452592 lines=12697
+AdRule.list bytes=257025 lines=8642
