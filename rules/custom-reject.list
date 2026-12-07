@@ -1,12 +1,6 @@
-# Owner-maintained reject rules for Shadowrocket.
-# Used by adblock.conf as: RULE-SET,...,REJECT
-# One rule per line. Do NOT append a policy (REJECT is set by the conf).
+# Personal catch-all rejects (append domains you find in Shadowrocket logs).
+# Loaded after rules/cn-apps-reject.list. Do NOT append REJECT policy.
 #
-# Examples (uncomment / replace with real ad domains you catch in logs):
 # DOMAIN-SUFFIX,ads.example.com
 # DOMAIN,ad.tracker.example.com
-# DOMAIN-KEYWORD,pangolin
-# IP-CIDR,203.0.113.0/24,no-resolve
-#
-# Keep at least one real rule below so RULE-SET parses cleanly.
 DOMAIN,shadowrocket-config-placeholder.invalid

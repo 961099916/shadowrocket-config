@@ -1,5 +1,7 @@
 # 可选模块（路径级 / 开屏）
 
+域名级国内 App 规则已在 `rules/cn-apps-reject.list`；这里只补「同域路径 / 开屏 JSON」层。
+
 域名 `REJECT` 拦不住「同域路径广告」或「开屏 JSON」时，再开这一层。
 
 ## 前置：HTTPS 解密
