@@ -6,7 +6,7 @@
 
 ## 自动更新上游规则
 
-仓库已配置 GitHub Actions：每天定时把 blackmatrix7 / NobyDa 等高星规则拉取到 `rules/upstream/`，有变更就自动 commit。
+仓库已配置 GitHub Actions：每天北京时间 05:00 定时把 blackmatrix7 / NobyDa 等高星规则拉取到 `rules/upstream/`，有变更就自动 commit。
 
 - Workflow：`.github/workflows/sync-upstream-rules.yml`
 - 也可在 GitHub → Actions → **Sync upstream rules** → Run workflow 手动跑
