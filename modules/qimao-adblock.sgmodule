@@ -6,6 +6,9 @@
 DOMAIN,cdn-ad.wtzw.com,REJECT
 DOMAIN,cdn-new-ad.wtzw.com,REJECT
 DOMAIN,qm-ab.wtzw.com,REJECT
+DOMAIN,drs-ipv6.wtzw.com,REJECT
+DOMAIN,drs.wtzw.com,REJECT
+DOMAIN,api-bs.wtzw.com,REJECT
 DOMAIN,api-adx.52qumao.com,REJECT
 DOMAIN,api-cfg.52qumao.com,REJECT
 DOMAIN,pgdt.ugdtimg.com,REJECT
@@ -34,6 +37,8 @@ DOMAIN-KEYWORD,qmad.qm989.com,REJECT
 cdn-ad.wtzw.com = 0.0.0.0
 cdn-new-ad.wtzw.com = 0.0.0.0
 qm-ab.wtzw.com = 0.0.0.0
+drs.wtzw.com = 0.0.0.0
+api-bs.wtzw.com = 0.0.0.0
 api-adx.52qumao.com = 0.0.0.0
 pgdt.ugdtimg.com = 0.0.0.0
 dsp-creative.ubixioe.com = 0.0.0.0

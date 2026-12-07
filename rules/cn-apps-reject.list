@@ -160,6 +160,10 @@ DOMAIN-SUFFIX,adver.qq.com
 DOMAIN,cdn-ad.wtzw.com
 DOMAIN,cdn-new-ad.wtzw.com
 DOMAIN,qm-ab.wtzw.com
+DOMAIN,api-bs.wtzw.com
+DOMAIN,drs.wtzw.com
+DOMAIN,drs-ipv6.wtzw.com
+DOMAIN,api-ks.wtzw.com
 DOMAIN,a-qmad.qimao.com
 DOMAIN,a-qmad.qm989.com
 DOMAIN,t-qmad.qm989.com
