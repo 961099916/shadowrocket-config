@@ -156,14 +156,25 @@ DOMAIN,cpu-openapi.baidu.com
 DOMAIN-SUFFIX,adsmind.apdcdn.tc.qq.com
 DOMAIN-SUFFIX,adver.qq.com
 
-# ---- 七猫小说 ----
+# ---- 七猫小说（社区合并 2026-12-07：可莉/vokins/toimc/zqzess/SMAdHosts/mraxu）----
+# 素材 CDN / 开屏
 DOMAIN,cdn-ad.wtzw.com
 DOMAIN,cdn-new-ad.wtzw.com
 DOMAIN,qm-ab.wtzw.com
+DOMAIN,mkt.wtzw.com
+DOMAIN,api.jietuhb.com
+DOMAIN,pgdt.ugdtimg.com
+# 广告 API（日志曾见 api-bs 被 GEOIP 直连）
 DOMAIN,api-bs.wtzw.com
+DOMAIN,api-ks.wtzw.com
+DOMAIN,api-adx.52qumao.com
+DOMAIN,api-cfg.52qumao.com
+DOMAIN,ad-drs.52qumao.com
+DOMAIN,ad-drs-ipv6.52qumao.com
 DOMAIN,drs.wtzw.com
 DOMAIN,drs-ipv6.wtzw.com
-DOMAIN,api-ks.wtzw.com
+DOMAIN-SUFFIX,52qumao.com
+# qm989 / qimao 投放
 DOMAIN,a-qmad.qimao.com
 DOMAIN,a-qmad.qm989.com
 DOMAIN,t-qmad.qm989.com
@@ -172,20 +183,10 @@ DOMAIN,a-remad.qm989.com
 DOMAIN,t-remad.qm989.com
 DOMAIN-KEYWORD,remad.qm989.com
 DOMAIN-KEYWORD,qmad.qm989.com
-DOMAIN,api-adx.52qumao.com
-DOMAIN,api-cfg.52qumao.com
-DOMAIN,ad-drs.52qumao.com
-DOMAIN,ad-drs-ipv6.52qumao.com
-DOMAIN,api.jietuhb.com
-DOMAIN,pgdt.ugdtimg.com
+DOMAIN-SUFFIX,qm989.com
+# 优比客思开屏联盟
 DOMAIN-SUFFIX,ubixioe.com
-
-# 七猫开屏/联盟补充（启动广告）
-DOMAIN,mkt.wtzw.com
-DOMAIN,update.wtzw.com
-DOMAIN,mobads.baidu.com
-DOMAIN,mobads-pre-config.cdn.bcebos.com
-DOMAIN,qzs.gdtimg.com
+# 穿山甲 / 快手 / 广点通（七猫常用联盟；gdt 已在通用 SDK 段）
 DOMAIN-SUFFIX,pglstatp-toutiao.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
@@ -193,3 +194,9 @@ DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
 DOMAIN,ug.pangolin-dsp-toutiao.com
 DOMAIN,open.e.kuaishou.cn
 DOMAIN-SUFFIX,adukwai.com
+DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adbkwai.com
+DOMAIN,mobads.baidu.com
+DOMAIN,mobads-logs.baidu.com
+DOMAIN,mobads-pre-config.cdn.bcebos.com
+DOMAIN,qzs.gdtimg.com

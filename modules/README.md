@@ -40,3 +40,5 @@ https://raw.githubusercontent.com/961099916/shadowrocket-config/main/modules/qim
 ```
 
 并开启 HTTPS 解密、安装且信任证书。七猫会检测 VPN/MITM，无法保证 100% 干净。
+
+规则已合并：可莉 LoonKissSurge、vokins/ad、toimc gist、zqzess SevenCat、mraxu float-adv、SMAdHosts 开屏域。更新后请同时更新 `daily.conf` 与本模块。
