@@ -167,6 +167,7 @@ DOMAIN,pgdt.ugdtimg.com
 # 广告 API（日志曾见 api-bs 被 GEOIP 直连）
 DOMAIN,api-bs.wtzw.com
 DOMAIN,api-ks.wtzw.com
+DOMAIN,api-cfg.wtzw.com
 DOMAIN,api-adx.52qumao.com
 DOMAIN,api-cfg.52qumao.com
 DOMAIN,ad-drs.52qumao.com

@@ -8,6 +8,7 @@ DOMAIN,cdn-new-ad.wtzw.com,REJECT
 DOMAIN,qm-ab.wtzw.com,REJECT
 DOMAIN,api-bs.wtzw.com,REJECT
 DOMAIN,api-ks.wtzw.com,REJECT
+DOMAIN,api-cfg.wtzw.com,REJECT
 DOMAIN,drs.wtzw.com,REJECT
 DOMAIN,drs-ipv6.wtzw.com,REJECT
 DOMAIN,api-adx.52qumao.com,REJECT
@@ -29,6 +30,10 @@ DOMAIN,open.e.kuaishou.cn,REJECT
 DOMAIN,mobads.baidu.com,REJECT
 
 [URL Rewrite]
+# 阅读页广告路径加强
+^https?:\/\/api-ks\.wtzw\.com\/.*(?:adv|ad) - reject
+^https?:\/\/api-cfg\.wtzw\.com\/.*(?:adv|reward|splash|operation) - reject
+^https?:\/\/cdn\.wtzw\.com\/.*reader.*(?:adv|ad|paragraph) - reject-dict
 ^https?:\/\/api-bc\.wtzw\.com\/api\/v\d\/search\/dispose - reject-dict
 ^https?:\/\/api-cfg\.wtzw\.com\/v\d\/splash - reject-dict
 ^https?:\/\/api-cfg\.wtzw\.com\/v\d\/reward\/ - reject
