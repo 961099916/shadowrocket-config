@@ -201,3 +201,43 @@ DOMAIN,mobads.baidu.com
 DOMAIN,mobads-logs.baidu.com
 DOMAIN,mobads-pre-config.cdn.bcebos.com
 DOMAIN,qzs.gdtimg.com
+
+# ---- 抖音 / 头条广告 ----
+DOMAIN,ad.toutiao.com
+DOMAIN,adshare.toutiao.com
+DOMAIN,ads.toutiao.com
+DOMAIN,sdfp.snssdk.com
+
+# ---- 爱奇艺 ----
+DOMAIN-SUFFIX,cupid.iqiyi.com
+DOMAIN-SUFFIX,msg.qy.net
+DOMAIN,t7z.cupid.iqiyi.com
+
+# ---- 优酷 ----
+DOMAIN-SUFFIX,atm.youku.com
+DOMAIN,iyes.youku.com
+DOMAIN,ad.api.3g.youku.com
+
+# ---- 酷狗 / 酷我 ----
+DOMAIN,adsfilebssdlbig.ali.kugou.com
+DOMAIN,splashimgbssdl.yun.kugou.com
+DOMAIN,rt-m.kugou.com
+DOMAIN,rich.kuwo.cn
+
+# ---- 喜马拉雅 ----
+DOMAIN,adse.ximalaya.com
+DOMAIN-SUFFIX,ad.ximalaya.com
+
+# ---- 酷安 ----
+DOMAIN-SUFFIX,ad.coolapk.com
+
+# ---- 什么值得买 / 贴吧（常见广告域）----
+DOMAIN-SUFFIX,e.smzdm.com
+DOMAIN,ad.tieba.baidu.com
+
+# ---- 知乎补充（配合 blackmatrix7 ZhihuAds）----
+DOMAIN,mqtt.zhihu.com
+
+# ---- 迅雷 / 芒果等常见 ----
+DOMAIN-SUFFIX,ad.hubcloud.com.cn
+DOMAIN,v.adx.hubcloud.com.cn

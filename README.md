@@ -1,27 +1,33 @@
 # shadowrocket-config
 
-个人维护的 iOS [Shadowrocket](https://apps.apple.com/app/shadowrocket/id932747118) 配置。
+个人维护的 iOS [Shadowrocket](https://apps.apple.com/app/shadowrocket/id932747118) 配置：**国内直连 / 国外代理 + 去广告**。
 
-## 日常推荐（国内直连 / 国外代理 + 去广告）
+规则优先引用 GitHub 高星上游（本仓只维护补丁与七猫等专项），手机端订阅后自动拉取。
 
-订阅：
+## 日常推荐
 
 ```
 https://raw.githubusercontent.com/961099916/shadowrocket-config/main/daily.conf
 ```
 
-手机上还要：
-
-1. 首页至少添加并**选中一个代理节点**  
-2. 底部或全局路由选 **配置**（不要选「代理」全局翻、也不要「直连」）  
-3. 配置里下载并**选中** `daily.conf` → 断开再开 VPN  
+1. 首页选中代理节点  
+2. 全局路由选 **配置**  
+3. 下载并选中本配置 → 重连 VPN  
 4. 设置 → 订阅：打开「打开时更新 / 自动后台更新」
 
-效果：微信/淘宝/银行等走直连；Google / GitHub / 外网走当前节点；广告域名 REJECT。
+## 上游来源（高星）
 
-## 仅去广告（全局直连）
+| 来源 | Stars（约） | 本仓用法 |
+| --- | ---: | --- |
+| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever) | 32k+ | 可选整包备选：`sr_ad_only.conf` / `lazy_group.conf` |
+| [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 29k+ | `Advertising` + `Advertising_Domain` + `ChinaMax` + `ZhihuAds` |
+| [NobyDa/Script](https://github.com/NobyDa/Script) | 8k+ | `Surge/AdRule.list` |
+| [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | 6k+ | 参考；路径级可按需自加模块 |
+| 本仓 | — | `cn-apps-reject` / `cn-direct` / 七猫模块 |
 
-若只想当广告过滤器、不翻墙，用：
+完整 Advertising 体积较大，首次下载与每次更新会慢一些，属正常。
+
+## 仅去广告（不翻墙）
 
 ```
 https://raw.githubusercontent.com/961099916/shadowrocket-config/main/adblock.conf
@@ -31,28 +37,31 @@ https://raw.githubusercontent.com/961099916/shadowrocket-config/main/adblock.con
 
 | 路径 | 用途 |
 | --- | --- |
-| `daily.conf` | **日常常开**：国内直连、国外代理、去广告 |
-| `adblock.conf` | 纯去广告（全部直连） |
-| `rules/cn-apps-reject.list` | 国内常用 App 广告域名 |
-| `rules/cn-direct.list` | 国内常用站点直连域名 |
-| `rules/custom-reject.list` | 你自己补的拦截 |
-| `modules/` | 路径级 / 开屏（需 HTTPS 解密）；含七猫模块 |
+| `daily.conf` | 日常：分流 + 高星去广告 + 本仓补丁 |
+| `adblock.conf` | 纯去广告（FINAL DIRECT） |
+| `rules/cn-apps-reject.list` | 国内常用 App 广告域名补丁 |
+| `rules/cn-direct.list` | 国内直连补丁（配合 ChinaMax） |
+| `rules/custom-reject.list` | 你自己的补漏 |
+| `modules/qimao-adblock.sgmodule` | 七猫路径级（需 HTTPS 解密） |
 
-## 维护
+## 可选模块
 
-- 漏拦广告 → `rules/cn-apps-reject.list` 或 `custom-reject.list`  
-- 国内站误走代理 → 把域名加进 `rules/cn-direct.list`  
-- 国外站误直连 → 检查是否被写进 `cn-direct.list`，或节点/GEOIP 是否异常  
-- list 里不要写策略名（`REJECT`/`DIRECT` 在 conf 里指定）
+通用路径级 / 开屏（blackmatrix7，需 MITM）：
 
-## 可选增强
+```
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rewrite/Shadowrocket/AdvertisingLite/AdvertisingLite.sgmodule
+```
 
-见 [`modules/README.md`](modules/README.md)。另引 [blackmatrix7 AdvertisingLite](https://github.com/blackmatrix7/ios_rule_script)。
+七猫：
+
+```
+https://raw.githubusercontent.com/961099916/shadowrocket-config/main/modules/qimao-adblock.sgmodule
+```
 
 ## 局限
 
-视频贴片 / 信息流原生广告、同域开屏仍可能残留；路径级需 MITM。GEOIP 依赖 Shadowrocket 内置库，极端 CDN 场景用 `cn-direct.list` 补洞。
+视频贴片、信息流原生广告、检测 VPN/MITM 的 App（如七猫阅读页）无法靠规则 100% 去除。误杀时把域名从 REJECT 改为放行，或写进更高优先级的 DIRECT。
 
 ## License
 
-个人自用。第三方规则版权归原作者。
+个人自用。上游规则版权归原作者。
