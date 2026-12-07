@@ -4,6 +4,14 @@
 
 规则优先引用 GitHub 高星上游（本仓只维护补丁与七猫等专项），手机端订阅后自动拉取。
 
+## 自动更新上游规则
+
+仓库已配置 GitHub Actions：每天定时把 blackmatrix7 / NobyDa 等高星规则拉取到 `rules/upstream/`，有变更就自动 commit。
+
+- Workflow：`.github/workflows/sync-upstream-rules.yml`
+- 也可在 GitHub → Actions → **Sync upstream rules** → Run workflow 手动跑
+- `daily.conf` / `adblock.conf` 已改为订阅本仓镜像地址，手机「更新配置」即可吃到最新合入
+
 ## 日常推荐
 
 ```

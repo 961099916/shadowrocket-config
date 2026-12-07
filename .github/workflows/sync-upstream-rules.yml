@@ -1,0 +1,38 @@
+name: Sync upstream rules
+
+on:
+  schedule:
+    # Daily 01:15 UTC ≈ 09:15 Asia/Shanghai (after Johnshall 08:00 rebuild window)
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream-rules
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Sync rule lists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/sync-upstream-rules.sh
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules/upstream
+          if git diff --staged --quiet; then
+            echo "No upstream changes."
+            exit 0
+          fi
+          git commit -m "chore: sync upstream ad/split rules ($(date -u +%Y-%m-%d))"
+          git push
