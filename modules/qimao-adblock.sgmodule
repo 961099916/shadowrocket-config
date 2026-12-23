@@ -30,22 +30,19 @@ DOMAIN,open.e.kuaishou.cn,REJECT
 DOMAIN,mobads.baidu.com,REJECT
 
 [URL Rewrite]
-# 阅读页广告路径加强
-^https?:\/\/api-ks\.wtzw\.com\/.*(?:adv|ad) - reject
-^https?:\/\/api-cfg\.wtzw\.com\/.*(?:adv|reward|splash|operation) - reject
-^https?:\/\/cdn\.wtzw\.com\/.*reader.*(?:adv|ad|paragraph) - reject-dict
+# 优先匹配 reject-dict（避免被下方兜底 reject 抢先命中导致返回非 JSON）
 ^https?:\/\/api-bc\.wtzw\.com\/api\/v\d\/search\/dispose - reject-dict
-^https?:\/\/api-cfg\.wtzw\.com\/v\d\/splash - reject-dict
-^https?:\/\/api-cfg\.wtzw\.com\/v\d\/reward\/ - reject
-^https?:\/\/api-cfg\.wtzw\.com\/v\d\/adv\/ - reject
-^https?:\/\/api-cfg\.wtzw\.com\/v\d\/offline-adv\/ - reject-dict
-^https?:\/\/api-cfg\.wtzw\.com\/v\d\/operation\/index\?ad_personal_switch - reject-dict
-^https?:\/\/api-cfg\.wtzw\.com\/v\d\/(adv|reward|operation) - reject
-^https?:\/\/api-ks\.wtzw\.com\/api\/v(?:1|2)\/(float-adv|init-adv|reader-adv) - reject
 ^https?:\/\/api-bc\.wtzw\.com\/api\/v\d\/book-store\/(config|push-book) - reject-dict
 ^https?:\/\/api-bc\.wtzw\.com\/api\/v\d\/operation - reject-dict
+^https?:\/\/api-cfg\.wtzw\.com\/v\d\/splash - reject-dict
+^https?:\/\/api-cfg\.wtzw\.com\/v\d\/offline-adv\/ - reject-dict
+^https?:\/\/api-cfg\.wtzw\.com\/v\d\/operation\/index\?ad_personal_switch - reject-dict
 ^https?:\/\/api-gw\.wtzw\.com\/welf\/app\/v\d\/task\/red-packet - reject-dict
-^https?:\/\/cdn\.wtzw\.com\/bookimg\/free\/api\/v\d\/reader\/reader-copy-paragraph-all\.json - reject-dict
+^https?:\/\/cdn\.wtzw\.com\/.*reader.*(?:adv|ad|paragraph) - reject-dict
+
+# 阅读页与广告联盟路径兜底
+^https?:\/\/api-ks\.wtzw\.com\/.*(?:adv|ad) - reject
+^https?:\/\/api-cfg\.wtzw\.com\/.*(?:adv|reward|operation) - reject
 ^https?:\/\/sf3-fe-tos\.pglstatp-toutiao\.com\/obj\/ad-pattern\/ - reject
 ^https?:\/\/open\.e\.kuaishou\.cn\/rest\/e\/v3\/open\/univ - reject
 ^https?:\/\/api-access\.pangolin-sdk-toutiao(?:-b|1)?\.com\/api\/ad - reject
