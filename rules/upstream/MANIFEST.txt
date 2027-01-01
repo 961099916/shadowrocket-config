@@ -1,4 +1,4 @@
-# Synced at 2026-12-31T01:29:30Z
+# Synced at 2027-01-01T01:46:48Z
 # Sources: blackmatrix7/ios_rule_script, NobyDa/Script
 Advertising.list bytes=26853 lines=792
 Advertising_Domain.list bytes=5906886 lines=290403
